@@ -1,1 +1,2 @@
-Welcome to the Lap-Simulation-App wiki!
+# Lap Simulation Wiki
+This is where all files, functions, and classes are described for clarity and onboarding of new members onto the project. All questions about the project should be able to be answered on this wiki on code in the `develop` and `main` branches.
